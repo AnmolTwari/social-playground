@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy';
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: cornflowerblue;
+}
+#card{
+    border-radius: 15px;
+    height: 450px;
+    width: 350px;
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+}   
+#card img{
+    height: 55%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+#card h1{
+    font: size 25px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+#card h5{
+    font-size: 25px;
+    color: red;
+    margin-bottom: 20px;
+
+}
+#card button{
+    background-color: cadetblue;
+    color: white;
+    font-weight: 700;
+    padding: 12px 20px;
+    border-radius: 5px;
+    border: none;
+    margin: 5px;
+    cursor: pointer;
+}
+#card #remove{
+    background-color: #dadada;
+    color: black;
+}
+#container{
+    border-radius: 15px;
+    height: 450px;
+    width: 350px;
+    background-color: white;
+    /* padding: 30px; */
+    /* text-align: center; */
+    margin: 10px;
+    position: relative;
+    overflow: hidden;
+}
+#container img{
+    object-fit: cover;
+    object-position: center;
+    height: 100%;
+    width: 100%;
+    border-radius: 15px;
+}
+#container i{
+    color: #fff;
+    font-size: 60px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%)scale(0);
+    opacity: 0;
+    transition: transform ease 0.5s;
+}
+.cursor{
+    /* color: red; */
+    height: 20px;
+    width: 20px;
+    background-color:white;
+    
+    border-radius: 50%;
+    position: absolute;
+    top: 90%;
+    left: 35%;
+    transition: all linear 0.2s;
+    mix-blend-mode: difference;
+    
+}
+#main{
+    height: 450px;
+    width: 350px;
+    border-radius:15px;
+    /* border: 2px solid red; */
+    background-color: black;
+    position: relative;
+    overflow: hidden;
+
+}
+.elem{
+    height: 112.5px;
+    width: 100%;
+    /* background-color: red; */
+    border-bottom: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    overflow: hidden;
+}
+.elem h1{
+    color: white;
+    font-size: 3vw;
+    position: relative;
+    z-index: 9;
+    mix-blend-mode: difference;
+    margin: 0;
+}
+.elem img{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    object-position: center;
+    /* justify-content: flex-end; */
+    /* align-items: end; */
+    border-radius: 50%;
+    position: absolute;
+    /* top: 50%; */
+    /* left: 90%; */
+    transform: translate(-50%, -50%);
+    /* transform: translate(-90%, -50%); */
+    opacity: 0;
+    transition: all linear 0.3s;
+    pointer-events: none;
+}
+#card2{
+    height: 450px;
+    width: 350px;
+    background-color: #fff;
+    border-radius: 15px;
+    border: 1px solid black;
+    margin: 10px;
+    overflow: hidden;
+    position: relative;
+}
+#storiyan{
+    height: 120px;
+    width: 100%;
+    border: 1px solid black;
+    padding: 15px;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+#storiyan::-webkit-scrollbar{
+    display: none;
+}
+.story{
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    border: 2px solid red;
+    overflow: hidden;
+    display: inline-block;
+    margin-right: 5px;
+}
+.story img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    
+}
+#full-screen{
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    display: none;
+}
